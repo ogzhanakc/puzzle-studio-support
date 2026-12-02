@@ -308,3 +308,41 @@ footer {
 footer a {
   color: inherit;
 }
+
+/* Four Minutes: olive cloth and highlighter instead of cobalt and saffron. */
+.theme-fm {
+  --porcelain: #eef0e6;
+  --ink: #1d2212;
+  --ink-soft: #5e654d;
+  --cobalt: #3f4d14;
+  --link: #3f4d14;
+  --line: #d9dccb;
+  --well: #e3e6d7;
+  --marker: #e4f25c;
+}
+
+@media (prefers-color-scheme: dark) {
+  .theme-fm {
+    --porcelain: #14170d;
+    --paper: #1e2215;
+    --ink: #eef1e0;
+    --ink-soft: #a9b093;
+    --cobalt: #55661f;
+    --link: #d4e36a;
+    --line: #333923;
+    --well: #262b1b;
+  }
+}
+
+.theme-fm .tile.present {
+  background: var(--marker);
+  border: none;
+}
+
+.theme-fm .tile.present::after {
+  display: none;
+}
+
+.theme-fm .tile.present span {
+  color: #1d2212;
+}
